@@ -1,0 +1,44 @@
+# ボットがキャッチできるイベント一覧
+詳細は[リファレンス](https://discordpy.readthedocs.io/ja/latest/api.html#event-reference)を参照してください。
+
+以下は使用できそうなイベントを抜粋しています。
+- サーバーのチャンネルの作成した時（on_guild_channel_create）
+- サーバーのチャンネルの削除した時（on_guild_channel_delete）
+- サーバーのチャンネルの更新した時（on_guild_channel_update）
+- サーバーのテキストチャンネルでメッセージがピン留めされた時、解除された時（on_guild_channel_pins_update）
+- サーバーのプライベートテキストチャンネルのメッセージが更新された時（on_private_channel_update）
+- サーバーのプライベートテキストチャンネルのメッセージがピン留めされた時、解除された時（on_private_channel_pins_update）
+- 誰かがメッセージを入力し始めた時（on_typing）
+- ボットがDiscordに接続した時（on_connect）
+- ボットがDiscordから切断した時（on_disconnect）
+- ボットが準備完了した時（on_ready）
+- サーバーが更新された時（on_guild_update）
+- サーバーに絵文字が追加・削除された時（on_guild_emojis_update）
+- サーバーに絵文字が更新された時（on_guild_stickers_update）
+- サーバーへの招待を作成した時（on_invite_create）
+- サーバーへの招待が削除された時（on_invite_delete）
+- サーバーに新規メンバーが参加された時（on_member_join）
+- サーバーからメンバーが脱退された時（on_member_remove）
+- サーバーのメンバーのプロフィールが更新された時（on_member_update）
+  - 以下の属性の内一つ以上更新された場合に発火します
+    - ニックネーム
+    - ロール
+    - ペンディング状態
+    - タイムアウト
+    - サーバー用アバター
+    - フラグ
+- サーバーのメンバーがBANされた時（on_member_ban）
+- サーバーのメンバーのBANが解除された時（on_member_unban）
+- サーバーのメンバーのプレゼンス（状態）が変更された時（on_presence_update）
+- サーバーのテキストチャンネルにメッセージが送信された時（on_message）
+- サーバーのテキストチャンネルのメッセージが編集された時（on_message_edit）
+- サーバーのメッセージが削除された時（on_message_delete）
+- サーバーのメッセージが一括削除された時（on_bulk_message_delete）
+- メッセージにリアクションを付けた時（on_reaction_add）
+- メッセージのリアクションが外された時（on_reaction_remove）
+- メッセージのリアクションが全て外された時（on_reaction_clear）
+- メッセージから絵文字が除去された時（on_reaction_clear_emoji）
+- サーバーに新しいロールが作成された時（on_guild_role_create）
+- サーバーにあるロールが更新された時（on_guild_role_update）
+- サーバーにあるロールが削除された時（on_guild_role_delete）
+- メンバーがボイスチャンネルに入室・退室した時（on_voice_state_update）
